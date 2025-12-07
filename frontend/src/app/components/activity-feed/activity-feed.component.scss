@@ -1,0 +1,66 @@
+.activity-feed-container {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.activity-item {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 16px 0;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.activity-content {
+  width: 100%;
+  padding-left: 16px;
+}
+
+.activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.activity-user {
+  font-weight: 500;
+  color: #333;
+}
+
+.activity-description {
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.activity-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.no-activities {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+.icon-primary {
+  color: #667eea;
+}
+
+.icon-accent {
+  color: #764ba2;
+}
+
+.icon-warn {
+  color: #f44336;
+}
+

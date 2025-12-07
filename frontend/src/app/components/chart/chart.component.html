@@ -1,0 +1,27 @@
+<div class="chart-container">
+  <div class="chart-controls">
+    <mat-form-field appearance="outline">
+      <mat-label>Time Range</mat-label>
+      <mat-select [value]="hours()" (selectionChange)="onHoursChange($event.value)">
+        <mat-option [value]="6">Last 6 hours</mat-option>
+        <mat-option [value]="12">Last 12 hours</mat-option>
+        <mat-option [value]="24">Last 24 hours</mat-option>
+        <mat-option [value]="48">Last 48 hours</mat-option>
+        <mat-option [value]="168">Last 7 days</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+
+  <div *ngIf="isLoading()" class="chart-loading">
+    <mat-spinner diameter="40"></mat-spinner>
+  </div>
+
+  <div *ngIf="!isLoading()" class="chart-wrapper">
+    <canvas baseChart
+            [data]="chartData()"
+            [type]="chartType"
+            [options]="chartOptions">
+    </canvas>
+  </div>
+</div>
+

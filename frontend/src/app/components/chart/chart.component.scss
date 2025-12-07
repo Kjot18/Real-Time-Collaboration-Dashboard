@@ -1,0 +1,25 @@
+.chart-container {
+  position: relative;
+  height: 350px;
+  padding: 20px;
+}
+
+.chart-controls {
+  margin-bottom: 20px;
+
+  mat-form-field {
+    width: 200px;
+  }
+}
+
+.chart-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.chart-wrapper {
+  height: calc(100% - 60px);
+}
+

@@ -1,0 +1,28 @@
+<div class="activity-feed-container">
+  <div *ngIf="isLoading()" class="loading">
+    <mat-spinner diameter="40"></mat-spinner>
+  </div>
+
+  <mat-list *ngIf="!isLoading()">
+    <mat-list-item *ngFor="let activity of activities()" class="activity-item">
+      <mat-icon matListItemIcon [class]="'icon-' + getEventColor(activity.eventType)">
+        {{ getEventIcon(activity.eventType) }}
+      </mat-icon>
+      <div matListItemTitle class="activity-content">
+        <div class="activity-header">
+          <span class="activity-user">{{ activity.userId?.name || 'Unknown' }}</span>
+          <mat-chip [color]="getEventColor(activity.eventType)">
+            {{ activity.eventType }}
+          </mat-chip>
+        </div>
+        <div class="activity-description">{{ activity.description }}</div>
+        <div class="activity-time">{{ formatTimestamp(activity.timestamp) }}</div>
+      </div>
+    </mat-list-item>
+
+    <mat-list-item *ngIf="activities().length === 0">
+      <div class="no-activities">No activities found</div>
+    </mat-list-item>
+  </mat-list>
+</div>
+

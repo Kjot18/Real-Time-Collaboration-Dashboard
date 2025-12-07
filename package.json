@@ -1,0 +1,17 @@
+{
+  "name": "real-time-collaboration-dashboard",
+  "version": "1.0.0",
+  "description": "Enterprise-grade real-time collaboration dashboard",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && ng serve",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && ng build",
+    "build:backend": "cd backend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": ["dashboard", "real-time", "analytics", "collaboration"],
+  "author": "",
+  "license": "MIT"
+}
+
